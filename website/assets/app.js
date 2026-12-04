@@ -5,7 +5,7 @@
    ========================================================= */
 
 // Link zum GitHub-Repo (für "Diese Seite bearbeiten"). Leer lassen = Link ausblenden.
-const REPO_URL = "";          // z. B. "https://github.com/NAME/roboterhand-lernkit"
+const REPO_URL = "https://github.com/eren6835/IPP";
 const REPO_BRANCH = "main";
 const SPEICHER_KEY = "roboterhand-lernkit-v1";
 
