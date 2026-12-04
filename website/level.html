@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Level – Roboterhand Lernkit</title>
+  <link rel="icon" href="assets/img/hand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="entwurf-banner">Entwurf · Alles mit <strong>„Vorschlag“</strong> ist noch nicht im Team abgestimmt</div>
+
+<header class="kopf">
+  <div class="container">
+    <a class="logo" href="index.html"><img src="assets/img/hand.svg" alt="" width="28" height="28"> Roboterhand</a>
+    <nav>
+      <a href="index.html#lernpfad">Lernpfad</a>
+      <a href="index.html#hilfe">Hilfe</a>
+      <a id="bearbeiten" hidden>Seite bearbeiten</a>
+    </nav>
+  </div>
+</header>
+
+<section class="level-kopf">
+  <div class="container" style="max-width:860px">
+    <a class="zurueck" href="index.html#lernpfad">← Alle Level</a>
+    <div class="label" id="level-label">Level</div>
+    <h1 id="level-titel">Lade …</h1>
+    <div class="meta" id="level-meta"></div>
+    <div class="fortschritt">
+      <div class="balken"><div id="level-balken"></div></div>
+      <span id="level-fortschritt"></span>
+    </div>
+  </div>
+</section>
+
+<main class="container" style="padding:0">
+  <article class="inhalt" id="inhalt"></article>
+</main>
+
+<footer>
+  <div class="container">
+    <span>Humanoide Roboterhand · Interdisziplinäres Praxisprojekt WiSe 26/27</span>
+    <a class="repo-link" hidden>Diese Website auf GitHub bearbeiten</a>
+  </div>
+</footer>
+
+<script src="assets/vendor/marked.umd.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

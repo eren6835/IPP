@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="system-ui, sans-serif" font-size="14">
+  <rect width="640" height="300" fill="#fbfcfe"/>
+  <!-- Netzteil -->
+  <rect x="20" y="30" width="150" height="90" rx="10" fill="#e8ecf5" stroke="#14213d" stroke-width="2"/>
+  <text x="95" y="62" text-anchor="middle" font-weight="700">5-V-Netzteil</text>
+  <text x="50" y="100" fill="#d62828" font-weight="700">+5 V</text>
+  <text x="115" y="100" font-weight="700">GND</text>
+  <!-- ESP32 -->
+  <rect x="20" y="180" width="170" height="100" rx="10" fill="#14213d"/>
+  <text x="105" y="215" text-anchor="middle" fill="#fff" font-weight="700">ESP32</text>
+  <text x="60" y="272" text-anchor="middle" fill="#cfd6e6">GPIO 4</text>
+  <text x="145" y="272" text-anchor="middle" fill="#cfd6e6">GND</text>
+  <circle cx="60" cy="240" r="6" fill="#ff7a1a"/>
+  <circle cx="145" cy="240" r="6" fill="#999"/>
+  <!-- Servo -->
+  <rect x="460" y="110" width="150" height="80" rx="10" fill="#2c3f69"/>
+  <text x="535" y="145" text-anchor="middle" fill="#fff" font-weight="700">Servo</text>
+  <text x="535" y="167" text-anchor="middle" fill="#cfd6e6" font-size="12">MG90S / SG90</text>
+  <!-- Elko -->
+  <rect x="245" y="40" width="40" height="56" rx="6" fill="#3a4a6b"/>
+  <rect x="273" y="40" width="12" height="56" fill="#c9d1e4"/>
+  <text x="265" y="30" text-anchor="middle" font-size="12">Elko</text>
+  <text x="300" y="72" font-size="11" fill="#5b6475">− an GND</text>
+  <!-- Leitungen -->
+  <!-- +5V rot -->
+  <path d="M60 106 V140 H420 V130 H460" fill="none" stroke="#d62828" stroke-width="4"/>
+  <path d="M255 96 V140" stroke="#d62828" stroke-width="3"/>
+  <!-- GND braun -->
+  <path d="M130 106 V155 H460" fill="none" stroke="#6b4226" stroke-width="4"/>
+  <path d="M279 96 V155" stroke="#6b4226" stroke-width="3"/>
+  <!-- gemeinsame Masse -->
+  <path d="M145 240 V230 H230 V155" fill="none" stroke="#6b4226" stroke-width="4" stroke-dasharray="8 5"/>
+  <text x="238" y="215" fill="#6b4226" font-weight="700">gemeinsame Masse!</text>
+  <!-- Signal orange -->
+  <path d="M60 240 V290 H430 V175 H460" fill="none" stroke="#ff7a1a" stroke-width="4"/>
+  <text x="300" y="283" fill="#e0620a" font-weight="700">Signal</text>
+  <text x="330" y="133" fill="#d62828" font-weight="700">rot: +5 V</text>
+  <text x="330" y="172" fill="#6b4226" font-weight="700">braun: GND</text>
+</svg>

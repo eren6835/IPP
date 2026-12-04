@@ -1,0 +1,85 @@
+{
+  "_hinweis": "Reihenfolge hier = Reihenfolge auf der Website. 'vorschlag: true' zeigt das Level als Vorschlag (noch nicht im Team abgestimmt). 'datei' ist die Markdown-Datei im Ordner inhalte/.",
+  "levels": [
+    {
+      "id": "0",
+      "label": "Level 0",
+      "titel": "Auspacken & Einrichten",
+      "kurz": "Box öffnen, Arduino IDE installieren, ersten Sketch hochladen. Noch ganz ohne Servo.",
+      "dauer": "ca. 30 min",
+      "schwierigkeit": 1,
+      "vorschlag": true,
+      "datei": "level-0.md"
+    },
+    {
+      "id": "1",
+      "label": "Level 1",
+      "titel": "Servo ansteuern",
+      "kurz": "Verstehe, wie ein Servo funktioniert, schließe ihn richtig an und bewege jeden Finger einzeln.",
+      "dauer": "ca. 90 min",
+      "schwierigkeit": 1,
+      "vorschlag": false,
+      "datei": "level-1.md"
+    },
+    {
+      "id": "2",
+      "label": "Level 2",
+      "titel": "Gesten programmieren",
+      "kurz": "Mehrere Finger koordiniert bewegen und ganze Gesten wie Daumen hoch, Peace oder Zählen ausgeben.",
+      "dauer": "ca. 2 h",
+      "schwierigkeit": 2,
+      "vorschlag": false,
+      "datei": "level-2.md"
+    },
+    {
+      "id": "3",
+      "label": "Level 3",
+      "titel": "Fehlerbehebung",
+      "kurz": "Typische Fehler bewusst einbauen, Symptome erkennen und systematisch beheben. Werde zum Fehler-Detektiv.",
+      "dauer": "ca. 90 min",
+      "schwierigkeit": 2,
+      "vorschlag": false,
+      "datei": "level-3.md"
+    },
+    {
+      "id": "3-5",
+      "label": "Level 3½",
+      "titel": "Fernsteuerung vom Laptop",
+      "kurz": "Die Hand per Befehl vom Laptop steuern (USB oder WLAN). Die Brücke zu Kamera und EMG.",
+      "dauer": "ca. 90 min",
+      "schwierigkeit": 2,
+      "vorschlag": true,
+      "datei": "level-3-5.md"
+    },
+    {
+      "id": "4",
+      "label": "Level 4",
+      "titel": "Kamerasteuerung",
+      "kurz": "Die Laptopkamera erkennt deine Hand, die Roboterhand macht die Bewegung nach.",
+      "dauer": "ca. 2–3 h",
+      "schwierigkeit": 3,
+      "vorschlag": false,
+      "datei": "level-4.md"
+    },
+    {
+      "id": "5",
+      "label": "Level 5",
+      "titel": "EMG-Steuerung",
+      "kurz": "Mit dem EMG-Sensor die Muskelsignale deines Unterarms messen und auf die Roboterhand übertragen.",
+      "dauer": "ca. 2–3 h",
+      "schwierigkeit": 3,
+      "vorschlag": false,
+      "datei": "level-5.md"
+    },
+    {
+      "id": "bonus",
+      "label": "Bonus",
+      "titel": "Challenges & eigene Projekte",
+      "kurz": "Stein-Schere-Papier gegen die Hand, Fingeralphabet und eigene Ideen. Für alle, die nicht aufhören wollen.",
+      "dauer": "offen",
+      "schwierigkeit": 3,
+      "vorschlag": true,
+      "datei": "level-bonus.md"
+    }
+  ]
+}
